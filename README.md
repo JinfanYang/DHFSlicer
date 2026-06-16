@@ -15,7 +15,7 @@ Parameters:
     -accuracy [] 
 	    voxel_size = accuracy * bb_diagonal
 	    ray_offset = voxel_size 
-	    default: 0.005 (0.5%)
+	    default: 0.005 (0.5%)
 
     -thickness []
 	    use this flag to specify absolute value for thickness
